@@ -1,11 +1,5 @@
 # Pertemuan 11 — Exception Handling (Java)
 
-**Mata Kuliah:** Pemrograman Berbasis Objek (PBO)  
-**Nama:** Nisa Azzahra Abdullah (20250803065)  
-**Universitas Esa Unggul — Fakultas Ilmu Komputer**
-
----
-
 ## 📚 Ringkasan Kegiatan Pembelajaran
 
 Pada pertemuan hari ini, saya mempelajari cara menangani error dalam program Java menggunakan exception handling. Materi yang dipelajari meliputi penggunaan `try-catch`, `finally`, `throw`, dan `throws`. Selain itu, saya juga belajar menggunakan `while(true)` untuk mengulang input ketika terjadi kesalahan, serta multi-catch untuk menangani beberapa jenis exception. Dari latihan yang diberikan, saya jadi lebih memahami bagaimana program tetap bisa berjalan dan memberikan pesan yang sesuai ketika pengguna memasukkan data yang tidak valid.
